@@ -9,7 +9,7 @@
 
 | Flag | Language | Proficiency |
 | :--- | :--- | :--- |
-| :vn: | Vietnamese | Native |
+| 🇻🇳 | Vietnamese | Native |
 | :us: | English | Fluent / Working |
 | :es: | Spanish | Intermediate |
 | :cn: | Chinese | Basic |
