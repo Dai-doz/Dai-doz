@@ -6,10 +6,10 @@
 - ⚡ Fun fact: Im really love who support my project
 
 ### 🌐 Languages I Speak
-- <img src="https://flagcdn.com" width="20" align="absmiddle" alt="Vietnam"> **Vietnamese** — Main / Native
-- <img src="https://flagcdn.com" width="20" align="absmiddle" alt="United States"> **English (US)**
-- <img src="https://flagcdn.com" width="20" align="absmiddle" alt="Spain"> **Spanish**
-- <img src="https://flagcdn.com" width="20" align="absmiddle" alt="China"> **Chinese**
+- <img src="https://jsdelivr.net" width="20" align="absmiddle" alt="Vietnam"> **Vietnamese** — Main / Native
+- <img src="https://jsdelivr.net" width="20" align="absmiddle" alt="United States"> **English (US)**
+- <img src="https://jsdelivr.net" width="20" align="absmiddle" alt="Spain"> **Spanish**
+- <img src="https://jsdelivr.net" width="20" align="absmiddle" alt="China"> **Chinese**
 
 ### 🛠 Tech Stack:
 
