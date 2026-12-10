@@ -5,14 +5,14 @@
 - 🌱 I’m currently learning C++
 - ⚡ Fun fact: Im really love who support my project
 
+### 🌐 Language
 
 | Flag | Language | Proficiency |
 | :--- | :--- | :--- |
-| ![Vietnam](https://flagcdn.com) | Vietnamese | Native |
-| ![United States](https://flagcdn.com) | English | Fluent / Working |
-| ![Spain](https://flagcdn.com) | Spanish | Intermediate |
-| ![China](https://flagcdn.com) | Chinese | Basic |
-
+| :vn: | Vietnamese | Native |
+| :us: | English | Fluent / Working |
+| :es: | Spanish | Intermediate |
+| :cn: | Chinese | Basic |
 
 ### 🛠 Tech Stack:
 
